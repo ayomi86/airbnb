@@ -1,0 +1,53 @@
+{
+  "listings": [
+    {
+      "id": "1",
+      "title": "Cozy Apartment in Lagos Island",
+      "description": "A beautiful and cozy apartment with stunning ocean views, fully furnished with modern amenities.",
+      "imageUrl": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "price": 75000,
+      "location": "Lagos Island, Lagos",
+      "host": "Ayomi",
+      "rating": 4.8,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "maxGuests": 4,
+      "type": "Apartment",
+      "amenities": ["WiFi", "Air Conditioning", "Kitchen", "TV"],
+      "date": "2026-04-07"
+    },
+    {
+      "id": "2",
+      "title": "Luxury Villa in Lekki",
+      "description": "Spacious luxury villa with private pool, perfect for families and groups looking for a premium stay.",
+      "imageUrl": "https://images.pexels.com/photos/32870/pexels-photo.jpg",
+      "price": 250000,
+      "location": "Lekki Phase 1, Lagos",
+      "host": "Tunde",
+      "rating": 4.9,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "maxGuests": 8,
+      "type": "Villa",
+      "amenities": ["WiFi", "Pool", "Air Conditioning", "Kitchen", "Parking"],
+      "date": "2026-04-07"
+    },
+    {
+      "id": "3",
+      "title": "Modern Studio in Abuja",
+      "description": "Clean and modern studio apartment in the heart of Abuja, close to major attractions and business districts.",
+      "imageUrl": "https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg",
+      "price": 45000,
+      "location": "Wuse 2, Abuja",
+      "host": "Kemi",
+      "rating": 4.6,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "maxGuests": 2,
+      "type": "Studio",
+      "amenities": ["WiFi", "Air Conditioning", "TV"],
+      "date": "2026-04-07"
+    }
+  ],
+  "users": []
+}
